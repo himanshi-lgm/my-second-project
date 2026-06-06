@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box blue">Remove Box</div>
+    <button onclick="removeColor()">Remove Blue</button>
+
+    <script>
+        function removeColor() {
+            let box = document.getElementById("box");
+            box.classList.remove("blue");
+        }
+    </script>
+
+</body>
+
+</html>
+<!-- contains -->
+<!-- <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .active {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box active">Check Class</div>
+    <button onclick="checkClass()">Check</button>
+
+    <script>
+        function checkClass() {
+            let box = document.getElementById("box");
+
+            if (box.classList.contains("active")) {
+                alert("Class active hai ✅");
+            } else {
+                alert("Class active nahi hai ❌");
+            }
+        }
+    </script>
+
+</body>
+
+</html> -->
+<!-- remove -->
+<!-- <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box blue">Remove Box</div>
+    <button onclick="removeColor()">Remove Blue</button>
+
+    <script>
+        function removeColor() {
+            let box = document.getElementById("box");
+            box.classList.remove("blue");
+        }
+    </script>
+
+</body>
+
+</html> -->
+
+<!--add -->
+
+<!-- <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .green {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box">Add Class</div>
+    <button onclick="addColor()">Add Green</button>
+
+    <script>
+        function addColor() {
+            let box = document.getElementById("box");
+            box.classList.add("green");
+        }
+    </script>
+
+</body>
+
+</html> -->
+
+<!-- toggle -->
+
+<!-- <style> 
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            margin: 20px;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box">Toggle Box</div>
+    <button onclick="toggleColor()">Toggle</button>
+
+    <script>
+    
+        function toggleColor() {
+            let box = document.getElementById("box");
+            box.classList.toggle("blue");
+        }
+    </script> -->

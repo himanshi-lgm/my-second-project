@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DOM Example</title>
+</head>
+
+<body>
+
+    <h1 id="welcome">Hello guest</h1>
+    <button onclick="updateWelcome()">Login</button>
+
+    <script>
+        function updateWelcome() {
+            let heading = document.getElementById("welcome");
+            heading.innerText = "Hi Himanshi 👋";
+            heading.style.color = "blue";
+        }
+    </script>
+    <button id="myButton" onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("myButton").innerText = "Clicked!";
+        }
+    </script>
+     <input type="text" id="nameInput" placeholder="Enter name">
+ <button onclick="highlightInput()">Highlight</button>
+ <script>
+   function highlightInput() {
+     document.getElementById("nameInput").style.border = "2px solid red";
+   }
+ </script>
+<p class="text">Paragraph 1</p>
+ <p class="text">Paragraph 2</p>
+ <button onclick="changeColor()">Change Color</button>
+ <script>
+   function changeColor() {
+     let paragraphs = document.getElementsByClassName("text");
+     for (let i = 0; i < paragraphs.length; i++) {
+       paragraphs[i].style.color = "blue";
+     }
+   }
+ </script>
+
+
+</body>
+
+</html>

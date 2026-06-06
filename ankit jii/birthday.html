@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <style>
+        :root {
+            --primary-color: #ff4b5c;
+            --bg-color: #fcfaff;
+            --card-bg: #ffffff;
+            --text-main: #333;
+            --text-muted: #666;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Outfit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Styles */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(15px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff4b5c, #ff7eb3);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .container {
+            max-width: 800px;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 60px;
+            border: 1px solid rgba(0, 0, 0, 0.02);
+            position: relative;
+            z-index: 10;
+        }
+
+        .main-img {
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 10px 40px rgba(255, 75, 92, 0.3);
+            margin-bottom: 30px;
+            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .main-img:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        p {
+            font-size: 22px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin: 20px auto;
+            max-width: 85%;
+        }
+
+        .btn-surprise {
+            background: linear-gradient(135deg, var(--primary-color), #ff7eb3);
+            color: white;
+            padding: 18px 45px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 15px 35px rgba(255, 75, 92, 0.4);
+            transition: all 0.3s;
+            margin-top: 20px;
+            z-index: 100;
+        }
+
+        .btn-surprise:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 45px rgba(255, 75, 92, 0.5);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 60px 5%;
+            max-width: 1300px;
+            margin: auto;
+        }
+
+        .gallery h2 {
+            font-size: 38px;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: 800;
+            color: var(--text-main);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            height: 380px;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.08);
+        }
+
+        .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+            color: white;
+            text-align: left;
+        }
+
+        .overlay h3 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .overlay p {
+            margin: 8px 0 0;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 100%;
+            line-height: 1.4;
+        }
+
+        /* section playlist */
+
+        /* section playlist styles integrated */
+        .music-section {
+            padding: 80px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: linear-gradient(to bottom, transparent, rgba(255, 75, 92, 0.05));
+        }
+
+        .music-section h2 {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 40px;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .music-card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            width: 320px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+        }
+
+        .disk {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: black;
+            position: relative;
+        }
+
+        .disk::after {
+            content: "";
+            width: 15px;
+            height: 15px;
+            background: pink;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .disk.playing {
+            animation: rotateDisk 3s linear infinite;
+        }
+
+        @keyframes rotateDisk {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .song-info {
+            margin-left: 15px;
+            text-align: left;
+        }
+
+        .song-info h3 {
+            margin: 0;
+        }
+
+        .song-info p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: gray;
+        }
+
+        .time {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }
+
+        .controls {
+            margin: 15px 0;
+        }
+
+        .controls button {
+            margin: 5px;
+            padding: 10px;
+            border: none;
+            border-radius: 50%;
+            background: #ec407a;
+            color: white;
+            cursor: pointer;
+        }
+
+        .controls button:hover {
+            background: #d81b60;
+        }
+
+        input[type="range"] {
+            width: 100%;
+        }
+
+        .playlist {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .playlist p {
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            padding: 5px;
+        }
+
+        .playlist p:first-child {
+            background: linear-gradient(to right, #f8bbd0, #e1bee7);
+            border-radius: 5px;
+        }
+
+        .volume-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 15px 0;
+            padding: 0 10px;
+        }
+
+        #volume-slider {
+            flex-grow: 1;
+            accent-color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: fixed;
+            top: -50px;
+            font-size: 20px;
+            color: var(--primary-color);
+            user-select: none;
+            pointer-events: none;
+            z-index: 2000;
+            animation: fall linear forwards;
+        }
+
+        /* Balloons Animation */
+        .balloons {
+            position: fixed;
+            bottom: -100px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .balloons div {
+            width: 60px;
+            height: 85px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            animation: float 15s infinite ease-in;
+            opacity: 0.35;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 0.35;
+            }
+
+            100% {
+                transform: translateY(-120vh) rotate(45deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive Improvements */
+        @media (max-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 46px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .main-img {
+                width: 260px;
+                height: 260px;
+            }
+        }
+
+        .special-message {
+            padding: 80px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: linear-gradient(to top, transparent, rgba(255, 75, 92, 0.03));
+        }
+
+        .special-message .container {
+            max-width: 800px;
+            text-align: center;
+            padding: 50px;
+            transition: transform 0.3s;
+        }
+
+        .special-message .container:hover {
+            transform: scale(1.02);
+        }
+
+        .special-message .title {
+            font-size: 42px;
+            background: linear-gradient(45deg, #ff4b5c, #ff7eb3);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            margin-bottom: 30px;
+        }
+
+        .special-message p {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .special-message .wish {
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-top: 30px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            font-family: 'Outfit', Arial, sans-serif;
+            color: #333;
+            text-align: center;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .love-section {
+            padding: 50px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 220px;
+            background: #fff;
+            padding: 10px;
+            border-radius: 15px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card p {
+            margin-top: 10px;
+            color: #ff4d6d;
+        }
+
+        /* Hearts */
+        .heart {
+            position: fixed;
+            top: -10px;
+            color: red;
+            font-size: 20px;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+        .gallery-wrapper {
+            display: flex;
+            gap: 30px;
+            padding: 40px 5%;
+            align-items: flex-start;
+        }
+
+        .main-gallery-side {
+            flex: 2;
+        }
+
+        .memories-side {
+            flex: 1;
+            background: rgba(255, 75, 92, 0.02);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px dashed var(--primary-color);
+        }
+
+        .memories-side .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .memories-side .card {
+            width: 100%;
+            max-width: 250px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .gallery-wrapper {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">🎂 Birthday Bash</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#music">Music</a>
+            <a href="#">emotions</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Happy Birthday My Love ❤️</h1>
+            <img src="a Image 2026-02-25 at 4.51.08 PM.jpeg" alt="My Love" class="main-img">
+            <p id="message"></p>
+            <button class="btn-surprise" onclick="showWish()">Click for Surprise 🎁</button>
+        </div>
+    </section>
+
+    <div class="balloons">
+        <div style="background: #ff4b5c; animation-delay: 0s;"></div>
+        <div style="background: #ffeb3b; animation-delay: 2s;"></div>
+        <div style="background: #03a9f4; animation-delay: 4s;"></div>
+        <div style="background: #8bc34a; animation-delay: 6s;"></div>
+    </div>
+
+
+    <div class="gallery-wrapper">
+        <div class="main-gallery-side" id="gallery">
+            <h2>📸 Our Photo Gallery</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="aa Image 2026-02-25 at 4.51.08 PM.jpeg">
+                </div>
+                <div class="card">
+                    <img src="a Image 2026-02-25 at 4.51.07 PM.jpeg">
+                </div>
+                <div class="card">
+                    <img src="a Image 2026-02-25 at 4.51.08 PM.jpeg">
+                </div>
+                <div class="card">
+                    <img src="ankit  Image 2026-02-25 at 5.36.51 PM.jpeg">
+                </div>
+                <div class="card">
+                    <img src="himanshi Image 2026-02-25 at 5.36.50 PM.jpeg">
+                    <div class="overlay">
+                        <h3>Party Decorations</h3>
+                        <p>Beautiful decorations for a perfect day</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="WhatsApp Image 2026-02-25 at 5.36.51 PM.jpeg">
+                </div>
+            </div>
+            <p
+                style="margin-top: 40px; font-size: 22px; color: #ff4b5c; font-weight: 600; text-align: center; font-style: italic; line-height: 1.6; padding: 0 40px; animation: fadeIn 2s ease-out;">
+                "In tasveeron mein basee hai hamari wo haseen yaadein jo mere dil ke sabse kareeb hain. Har muskurahat,
+                har pal, aur har din tumhare saath ek khoobsurat tohfa hai. I love you! ❤️"
+            </p>
+        </div>
+
+
+    </div>
+    <!-- section playlist -->
+
+
+
+    <section class="music-section" id="music">
+        <h2>🎵 Birthday Playlist</h2>
+
+        <div class="music-card">
+            <div class="top">
+                <div class="disk"></div>
+
+                <div class="song-info">
+                    <h3>Happy Birthday Song</h3>
+                    <p>Birthday Collection</p>
+                    <div class="time">
+                        <span>0:11</span>
+                        <span>2:30</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button onclick="playMusic()">▶️</button>
+                <button onclick="pauseMusic()">⏸</button>
+                <button onclick="stopMusic()">⏹</button>
+            </div>
+
+            <audio id="birthday-audio" loop>
+                <source src="WhatsApp Audio 2026-03-07 at 11.09.03 PM.mpeg" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="volume-control">
+                <span>🔈</span>
+                <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                <span>🔊</span>
+            </div>
+
+            <div class="playlist">
+                <p>1. Tere liye ❤️ <span>30:00</span></p>
+                <p>2. Celebration Time <span>32:00</span></p>
+            </div>
+        </div>
+    </section>
+    <!-- Additional Message Section -->
+    <section class="special-message">
+        <div class="container">
+            <h1 class="title">A Special Message for You</h1>
+            <p>
+                Happy Birthday to the most beautiful soul in my life.
+                You make my world brighter just by being in it.
+                Every smile of yours feels like a gift meant just for me.
+            </p>
+            <p>
+                With you, every moment becomes special and meaningful.
+                I wish you endless happiness, success and peace today and always.
+            </p>
+            <h3 class="wish">Happy Birthday my love ❤️</h3>
+        </div>
+    </section>
+
+    <div class="hearts-container"></div>
+    <div class="hearts"></div>
+
+    <aside class="memories-side" id="emotions">
+        <h3>❤️ Beautiful Memories</h3>
+        <div class="gallery">
+            <div class="card">
+                <img src="WhatsApp Image 2026-02-25 at 5.36.51 PM.jpeg">
+                <p>You are my forever ❤️</p>
+            </div>
+            <div class="card">
+                <img src="WhatsApp Image 2026-03-10 at 10.07.04 PM.jpeg">
+                <p>My life is beautiful with you</p>
+            </div>
+            <div class="card">
+                <img src="WhatsApp 2026-03-10 at 10.12.10 PM.jpeg">
+                <p>Every moment with you is special</p>
+            </div>
+        </div>
+    </aside>
+
+    <script>
+        // Typing Effect Logic
+        const text = "You are my life, my happiness and my biggest blessing 💖 I am so lucky to have you. Happy Birthday Jaan 🎂✨";
+        let typingIndex = 0;
+
+        function typing() {
+            const messageElement = document.getElementById("message");
+            if (messageElement && typingIndex < text.length) {
+                messageElement.innerHTML += text.charAt(typingIndex);
+                typingIndex++;
+                setTimeout(typing, 50);
+            }
+        }
+
+        // Start typing on load
+        window.addEventListener('load', typing);
+
+        // Surprise Wish Logic
+        function showWish() {
+            alert("I Love You So Much ❤️ Forever Together 💑");
+
+            // Play Birthday Music
+            playMusic();
+
+            // Add extra burst of hearts when clicked
+            for (let j = 0; j < 25; j++) {
+                setTimeout(createHeart, j * 60);
+            }
+        }
+
+        // Music Player Logic
+        const birthdayAudio = document.getElementById("birthday-audio");
+        const volumeSlider = document.getElementById("volume-slider");
+        const disk = document.querySelector('.disk');
+
+        function playMusic() {
+            if (birthdayAudio) {
+                birthdayAudio.play().catch(err => console.log("Playback failed:", err));
+                if (disk) disk.classList.add('playing');
+            }
+        }
+
+        function pauseMusic() {
+            if (birthdayAudio) {
+                birthdayAudio.pause();
+                if (disk) disk.classList.remove('playing');
+            }
+        }
+
+        function stopMusic() {
+            if (birthdayAudio) {
+                birthdayAudio.pause();
+                birthdayAudio.currentTime = 0;
+                if (disk) disk.classList.remove('playing');
+            }
+        }
+
+        // Volume Control
+        if (volumeSlider && birthdayAudio) {
+            volumeSlider.addEventListener("input", (e) => {
+                birthdayAudio.volume = e.target.value;
+            });
+        }
+
+        // Audio Event Listeners
+        if (birthdayAudio) {
+            birthdayAudio.onplay = () => disk && disk.classList.add('playing');
+            birthdayAudio.onpause = () => disk && disk.classList.remove('playing');
+            birthdayAudio.onended = () => disk && disk.classList.remove('playing');
+        }
+
+        // Play on first interaction to handle autoplay policies
+        document.addEventListener('click', function () {
+            if (birthdayAudio && birthdayAudio.paused && !birthdayAudio.ended && birthdayAudio.currentTime === 0) {
+                playMusic();
+            }
+        }, { once: true });
+
+        // Heart Animation Logic
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            const hearts = ['❤️', '💖', '💘', '💝', '💕', '🥰', '💗', '✨'];
+            heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            heart.style.opacity = Math.random() * 0.5 + 0.5;
+            heart.style.fontSize = Math.random() * 20 + 20 + 'px';
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        // Continuous hearts
+        setInterval(createHeart, 400);
+    </script>
+</body>
+
+</html>
